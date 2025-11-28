@@ -1,0 +1,13 @@
+h1 {
+    text-align: center;
+    color: Blue;
+}
+body {
+    background: url("basketball court.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+p {
+    font-size: 35px;
+}
